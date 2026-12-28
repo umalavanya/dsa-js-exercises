@@ -75,6 +75,7 @@ console.log("ABC".charCodeAt(0)) ;  // 65
 //6. String.fromCharCode(code) -> character from code unit
 console.log(String.fromCharCode(65, 66, 67)) ;  // "ABC"
 
+
 //---------------- Search and Judgment -----------------
 const sentence = "mozilla" ;
 
