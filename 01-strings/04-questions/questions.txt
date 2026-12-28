@@ -1,0 +1,179 @@
+JavaScript String Interview Questions
+A. Conceptual / Output Prediction
+What does "😀".length return? Why?
+
+What is the difference between slice() and substring()? Give examples where they produce different results.
+
+What is the difference between replace() and replaceAll()?
+
+What does "hello".indexOf("x") return?
+
+What does "Hello".at(-1) return? How is it different from "Hello"[-1]?
+
+What is the difference between trim(), trimStart(), and trimEnd()?
+
+What does "ABC".charCodeAt(0) return? How do you convert a code unit back to a character?
+
+Predict the output:
+
+javascript
+10 + "10"
+10 - "10"
+[1,2] + [3,4]
+What is the difference between "apple" < "banana" and "apple".localeCompare("banana")?
+
+What is the difference between "hello" and new String("hello")? Compare with typeof, ===, and ==.
+
+What happens when you do str[0] = 'H' on a string? Why?
+
+What does "hello".replace("l", "x") return? How do you replace all occurrences?
+
+What is the difference between charAt(10) and str[10] when index is out of bounds?
+
+What does String.fromCharCode(65, 66, 67) return?
+
+Why does "hello".toUpperCase() work if strings are primitive values?
+
+B. Basic Coding
+Write a function to reverse a string.
+
+Write a function to check if a string is a palindrome (ignore case and non-alphanumeric characters).
+
+Write a function to count the number of vowels in a string.
+
+Write a function to count occurrences of a specific character in a string.
+
+Write a function to capitalize the first letter of each word in a sentence.
+
+Write a function to truncate a string to a given length and append "...".
+
+Write a function to convert a string to a URL-friendly slug.
+
+Write a function to remove all whitespace from a string.
+
+Write a function to check if a string contains only digits.
+
+Write a function to repeat a string n times without using repeat().
+
+C. Intermediate Coding
+Write a function to find the first non-repeating character in a string.
+
+Write a function to remove duplicate characters from a string.
+
+Write a function to check if two strings are anagrams.
+
+Write a function to find the longest common prefix among an array of strings.
+
+Write a function to compress a string using run-length encoding (e.g., "aaabbc" → "a3b2c1").
+
+Write a function to reverse each word in a sentence while keeping word order.
+
+Write a function to replace all spaces in a string with "%20".
+
+Write a function to find the most frequently occurring character in a string.
+
+Write a function to check if a string is a valid palindrome after removing at most one character.
+
+Write a function to count the number of words in a string.
+
+Write a function to convert a string to camelCase.
+
+Write a function to convert a string to snake_case.
+
+Write a function to find all permutations of a string.
+
+Write a function to check if a string is a rotation of another string.
+
+Write a function to find the longest palindromic substring.
+
+D. Advanced Coding / Algorithmic
+Write a function to find the longest substring without repeating characters.
+
+Write a function to find the minimum window substring containing all characters of a target string.
+
+Write a function to find the longest repeating character replacement (at most k replacements).
+
+Write a function to check if a string is a valid parentheses sequence.
+
+Write a function to decode a string (e.g., "3[a2[c]]" → "accaccacc").
+
+Write a function to implement atoi (string to integer).
+
+Write a function to find the longest palindromic subsequence.
+
+Write a function to compute the edit distance between two strings.
+
+Write a function to find the longest common subsequence of two strings.
+
+Write a function to implement KMP string matching.
+
+Write a function to find the shortest palindrome by adding characters in front.
+
+Write a function to check if a string is a repeated substring pattern.
+
+Write a function to find the longest happy prefix (KMP failure function application).
+
+Write a function to group anagrams from an array of strings.
+
+Write a function to encode and decode a list of strings (length-prefix encoding).
+
+E. LeetCode / NeetCode Problem References
+Longest Substring Without Repeating Characters (LC 3)
+
+Minimum Window Substring (LC 76)
+
+Valid Anagram (LC 242)
+
+Valid Palindrome (LC 125)
+
+Longest Palindromic Substring (LC 5)
+
+Longest Repeating Character Replacement (LC 424)
+
+Group Anagrams (LC 49)
+
+Valid Parentheses (LC 20)
+
+Palindromic Substrings (LC 647)
+
+Encode and Decode Strings (LC 271)
+
+Longest Common Subsequence (LC 1143)
+
+Edit Distance (LC 72)
+
+Longest Palindromic Subsequence (LC 516)
+
+Regular Expression Matching (LC 10)
+
+Wildcard Matching (LC 44)
+
+Find the Index of the First Occurrence in a String (LC 28)
+
+Shortest Palindrome (LC 214)
+
+Repeated Substring Pattern (LC 459)
+
+Longest Happy Prefix (LC 1392)
+
+String to Integer (atoi) (LC 8)
+
+Longest Common Prefix (LC 14)
+
+Length of Last Word (LC 58)
+
+Isomorphic Strings (LC 205)
+
+Ransom Note (LC 383)
+
+Permutation in String (LC 567)
+
+Substring with Concatenation of All Words (LC 30)
+
+Longest Valid Parentheses (LC 32)
+
+Decode Ways (LC 91)
+
+ZigZag Conversion (LC 6)
+
+String Compression (LC 443)
