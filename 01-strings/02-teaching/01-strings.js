@@ -149,7 +149,7 @@ console.log("  hello  ".trimEnd()) ;    // "  hello"
 
 //---------------- Repeat, Pad, Concat -----------------
 console.log("ab".repeat(3)) ;           // "ababab"
-console.log("5".padStart(3, "0")) ;     // "005"
+console.log("5".padStart(3, "0")) ;     // "005"   // it reaches the length 3
 console.log("5".padEnd(3, "0")) ;       // "500"
 console.log("hello".concat(" ", "world")) ; // "hello world"
 
