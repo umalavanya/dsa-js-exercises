@@ -1,15 +1,4 @@
 similarly give a single .js file for 
-Greedy algorithms
-introduction 
-greedy strategy
-elements of greedy algorithms
-Does greedy always work?
-Advantages and disadvantages of greedy method
-Greedy applications
-understanding greedy techniques
-
-
-similarly give a single .js file for 
 Divide and conquer algorithmsintroduction
 what is divide and conquer strategy
 does divide and conquer always work?
