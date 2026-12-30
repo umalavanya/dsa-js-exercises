@@ -1,13 +1,4 @@
-similarly give a single .js file for 
-Divide and conquer algorithmsintroduction
-what is divide and conquer strategy
-does divide and conquer always work?
-divide and conquer visualization
-understanding divide and conquer
-Advantages of divide and conquer
-Disvantages of divide and conquer
-master theorem
-divide and conquer applications
+
 
 
 similarly give a single .js file for 
