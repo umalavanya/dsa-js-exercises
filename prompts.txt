@@ -1,28 +1,3 @@
-similarly give a single .js file
-for String algorithms
-String matching algorithmsbrute force method
-robin karp string matching algorithm
-string matching with finite automata
-KMP algorithmBoyce-moore algorithm
-Data structures for storing strings
-Hash tables for strings
-binary search trees for strings
-tries
-ternary search trees
-comparing BSTs, tries and tsts
-suffix trees
-
-
-
-similarly give a single .js file for 
-Algorithm design techniques
-introduction classification
-classification by implementation method
-classification by design method
-other classifications
-
-
-
 similarly give a single .js file for 
 Greedy algorithms
 introduction 
@@ -47,3 +22,12 @@ divide and conquer applications
 
 
 similarly give a single .js file for 
+Dynamic programming
+introduction
+what is dynamic programming strategy
+properties of dynamic programming strategy
+can dynamic programming solve all problems?
+dynamic programming approaches
+Examples of dynamic programming algorithms
+Understanding Dynamic programming
+Longest common subsequences
