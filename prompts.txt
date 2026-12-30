@@ -1,0 +1,49 @@
+similarly give a single .js file
+for String algorithms
+String matching algorithmsbrute force method
+robin karp string matching algorithm
+string matching with finite automata
+KMP algorithmBoyce-moore algorithm
+Data structures for storing strings
+Hash tables for strings
+binary search trees for strings
+tries
+ternary search trees
+comparing BSTs, tries and tsts
+suffix trees
+
+
+
+similarly give a single .js file for 
+Algorithm design techniques
+introduction classification
+classification by implementation method
+classification by design method
+other classifications
+
+
+
+similarly give a single .js file for 
+Greedy algorithms
+introduction 
+greedy strategy
+elements of greedy algorithms
+Does greedy always work?
+Advantages and disadvantages of greedy method
+Greedy applications
+understanding greedy techniques
+
+
+similarly give a single .js file for 
+Divide and conquer algorithmsintroduction
+what is divide and conquer strategy
+does divide and conquer always work?
+divide and conquer visualization
+understanding divide and conquer
+Advantages of divide and conquer
+Disvantages of divide and conquer
+master theorem
+divide and conquer applications
+
+
+similarly give a single .js file for 
