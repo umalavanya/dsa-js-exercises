@@ -136,9 +136,9 @@ console.log(word.slice(-4, -1)) ; // ["i", "l", "l"]
 console.log(word.slice(4, 1)) ;   // []
 
 //4. splice(start, deleteCount, ...items) -> MUTATES original array, returns removed elements
-const sp = [1, 2, 3, 4, 5] ;
-console.log(sp.splice(1, 2)) ;    // [2, 3]
-console.log(sp) ;                 // [1, 4, 5]
+const sp1 = [1, 2, 3, 4, 5] ;
+console.log(sp1.splice(1, 2)) ;    // [2, 3]
+console.log(sp1) ;                 // [1, 4, 5]
 
 //5. splice to insert without deleting
 const sp2 = [1, 4, 5] ;
