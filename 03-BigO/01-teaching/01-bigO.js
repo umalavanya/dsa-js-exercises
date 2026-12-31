@@ -16,6 +16,7 @@
 //   In plain English: f(n) is "at most a constant multiple of g(n) for large n".
 //   Big O is an UPPER BOUND.
 //
+// 
 // WHY BIG O MATTERS:
 //   1.  ABSTRACTION — ignores hardware, language, and constant factors
 //   2.  PREDICTION — tells you how an algorithm scales with input size
@@ -52,6 +53,7 @@
 // kind of bound.
 
 //---------------- 2.1 Big O — O(g(n)) — Upper Bound -----------------
+// 
 // f(n) = O(g(n))  iff  ∃ c > 0, n₀:  f(n) ≤ c · g(n)  for all n ≥ n₀
 //
 // "f grows NO FASTER THAN g (up to a constant factor)"
