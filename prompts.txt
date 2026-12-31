@@ -1,12 +1,4 @@
-similarly give a single .js file for 
-Complexity classes
-introduction
-polynomial/Exponential time
-what is decision problem?
-decision procedure
-what is a complexity classes
-types of complexity classes
-reductions
+
 
 similarly give a single .js file for 
 hacks on bitwise programming
