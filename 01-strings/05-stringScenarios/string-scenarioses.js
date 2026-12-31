@@ -20,3 +20,17 @@
 //
 // Test with: "john_doe", "1john", "jo hn", "abc"
 // ------------------------------------------------------------
+function validateUsername(username){
+    if(username.length < 5) return false;
+    if(/\s/.test(username)) false;
+    if(!/^[a-A-Z]/.test(username)) return false;
+    return true;
+
+}
+
+console.log("\n=== Scenario 1: validateUsername ===");
+assertEqual(validateUsername("john_doe"), true, 'validateUsername("john_doe")');
+assertEqual(validateUsername("1john"), false, 'validateUsername("1john")');
+assertEqual(validateUsername("jo hn"), false, 'validateUsername("jo hn")');
+assertEqual(validateUsername("abc"), false, 'validateUsername("abc")');
+
